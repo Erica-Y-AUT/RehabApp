@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_change_password"
+        android:title="Change Password"
+        android:icon="@android:drawable/ic_lock_lock" />
+
+    <item
+        android:id="@+id/action_sign_out"
+        android:title="Sign Out"
+        android:icon="@android:drawable/ic_lock_power_off" />
+
+</menu>
